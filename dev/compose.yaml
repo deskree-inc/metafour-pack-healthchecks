@@ -11,7 +11,7 @@ name: pack-healthchecks-dev
 
 services:
   healthchecks:
-    image: healthchecks/healthchecks:v5.0.3@sha256:5eb96eb72dc63ac24743f1c0fc4469931155329e05c9781a0809320de0ae479c
+    image: healthchecks/healthchecks:v5.1@sha256:b9bbb91f605a57715808cb0c356e7e426727cd0223cc4138d1d2ef07b073f09b
     environment:
       SECRET_KEY: ${HC_SECRET_KEY:?dev/record.sh sets it}
       SITE_ROOT: https://healthchecks.test
